@@ -1,0 +1,24 @@
+# Render.com'a tek tıkla kurulum: Dashboard > New > Blueprint > bu depoyu seç.
+# Gizli değerleri (sync: false) Render panelinde gir.
+services:
+  - type: web
+    name: glowr-api
+    runtime: docker
+    dockerContext: ./server
+    dockerfilePath: ./server/Dockerfile
+    healthCheckPath: /health
+    envVars:
+      - key: ANTHROPIC_API_KEY
+        sync: false
+      - key: RATE_LIMIT_PER_HOUR
+        value: "10"
+      - key: COACH_LIMIT_PER_HOUR
+        value: "40"
+      - key: SUPABASE_URL
+        sync: false
+      - key: SUPABASE_ANON_KEY
+        sync: false
+      - key: SUPABASE_SERVICE_ROLE_KEY
+        sync: false
+      - key: REVENUECAT_SECRET_KEY
+        sync: false
