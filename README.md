@@ -2,6 +2,8 @@
 
 Yüz analizi, kişiye özel glow-up rutini, AI koç ve ilerleme takibi sunan mobil uygulama (iOS ve Android).
 
+**Web sürümü:** https://berzaarsln.github.io/glowr/
+
 - **Uygulama:** Expo SDK 58, Expo Router, TypeScript
 - **Sunucu:** `server/`: Node.js + Claude API (yüz analizi, koç sohbeti, hesap silme)
 - **Tasarım:** koyu tema, "Neon Mint" paleti (`src/theme.ts`)
